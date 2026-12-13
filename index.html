@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100d34">
+<title>Next Token — A language model game</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg">
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<header>
+<div class="points"><svg viewBox="0 0 16 16" width="32" aria-hidden="true"><path fill="#ffb63f" d="M3 1h10v1h3v5h-1v1h-2v1h-2v1H9v3h3v2H4v-2h3v-3H5V9H3V8H1V7H0V2h3zM1 4v2h1v1h2V5H3V4zm14 0h-2v1h-1v2h2V6h1z" fill-rule="evenodd"/><path fill="#ffe578" d="M3 1h9v5h-1v2H9v1H6V8H5V6H4V3H3zM4 13h7v1H4z"/><path fill="#fff5cc" d="M5 2h2v4H6V4H5z"/></svg><span id="scoreLabel">BEST</span><span id="score">0000</span></div>
+<div id="health" hidden></div>
+<div class="controls">
+<button id="sound" class="icon" aria-label="Mute sound"><svg viewBox="0 0 20 20"><path d="M2 7h3V6h2V4h2V3h2v14H9v-1H7v-2H5v-1H2z"/><path class="waves" d="M13 7h2v6h-2zm2-3h2v2h-2zm2 2h2v8h-2zm-2 8h2v2h-2z"/><path class="mute" d="M12 7h2v2h-2zm4 0h2v2h-2zm-2 2h2v2h-2zm-2 2h2v2h-2zm4 0h2v2h-2z"/></svg></button>
+<button id="settings" class="icon" aria-label="Settings"><svg viewBox="0 0 20 20"><path fill-rule="evenodd" d="M8 1h4v3h2V3h2v1h1v2h-1v2h3v4h-3v2h1v2h-1v1h-2v-1h-2v3H8v-3H6v1H4v-1H3v-2h1v-2H1V8h3V6H3V4h1V3h2v1h2zM8 6v1H7v1H6v4h1v1h1v1h4v-1h1v-1h1V8h-1V7h-1V6z"/></svg></button>
+</div>
+</header>
+<main id="home">
+<h1 aria-label="Next Token"><svg id="logo" aria-hidden="true"></svg></h1>
+<p>You are the AI. Choose what comes next.</p>
+<nav>
+<button class="primary" id="start"><svg viewBox="0 0 10 12"><path d="M0 0h2v1h2v1h2v2h2v1h2v2H8v1H6v2H4v1H2v1H0z"/></svg>Start Game</button>
+<button id="help"><svg viewBox="0 0 18 14"><path fill-rule="evenodd" d="M0 1h2V0h5v1h4V0h5v1h2v12h-7v1H7v-1H0zM2 2v9h5v1h1V3H6V2zm14 0h-4v1h-2v9h1v-1h5z"/></svg>How to Play</button>
+</nav>
+</main>
+<main id="play" hidden></main>
+<dialog aria-labelledby="heading"></dialog>
+<script src="scene.js"></script>
+<script src="logo.js"></script>
+<script src="story.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
